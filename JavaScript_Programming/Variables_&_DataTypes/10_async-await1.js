@@ -8,4 +8,4 @@ function fetchPizza(flavor) {
       }
     }, 1000);
   });
-}
+} 
