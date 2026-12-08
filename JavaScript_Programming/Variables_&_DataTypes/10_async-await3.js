@@ -22,5 +22,5 @@ async function displayUser(userId) {
 }
 
 // Trigger both requests concurrently
-displayUser(101);
+displayUser(101); 
 displayUser(-5); 
